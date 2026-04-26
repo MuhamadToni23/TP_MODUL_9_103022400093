@@ -1,0 +1,15 @@
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\bin\Debug\net10.0\TP_MODUL_9_103022400093.exe
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\bin\Debug\net10.0\TP_MODUL_9_103022400093.deps.json
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\bin\Debug\net10.0\TP_MODUL_9_103022400093.runtimeconfig.json
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\bin\Debug\net10.0\TP_MODUL_9_103022400093.dll
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\bin\Debug\net10.0\TP_MODUL_9_103022400093.pdb
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\obj\Debug\net10.0\TP_MODUL_9_103022400093.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\obj\Debug\net10.0\TP_MODUL_9_103022400093.AssemblyInfoInputs.cache
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\obj\Debug\net10.0\TP_MODUL_9_103022400093.AssemblyInfo.cs
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\obj\Debug\net10.0\TP_MODUL_9_103022400093.csproj.CoreCompileInputs.cache
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\obj\Debug\net10.0\TP_MODUL_9_103022400093.sourcelink.json
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\obj\Debug\net10.0\TP_MODUL_9_103022400093.dll
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\obj\Debug\net10.0\refint\TP_MODUL_9_103022400093.dll
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\obj\Debug\net10.0\TP_MODUL_9_103022400093.pdb
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\obj\Debug\net10.0\TP_MODUL_9_103022400093.genruntimeconfig.cache
+C:\Users\Toni\OneDrive\Documents\KPL Tongki\TP_MODUL_9_103022400093\TP_MODUL_9_103022400093\obj\Debug\net10.0\ref\TP_MODUL_9_103022400093.dll
